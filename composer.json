@@ -9,14 +9,14 @@
         "homepage": "https://agencycoda.com"
     }],
     "require": {
-        "php": ">=7.3",
+        "php": "^8.3",
         "psr/container": "^1.0",
         "psr/http-message": "^1.0.1",
         "psr/http-server-middleware": "^1.0",
         "illuminate/database": "^8.20",
         "illuminate/pagination": "^8.20",
         "illuminate/filesystem": "^8.20",
-        "agencycoda/mia-core-mezzio": "v2.x-dev"
+        "agencycoda/mia-core-mezzio": "v3.x-dev"
     },
     "autoload": {
         "psr-4": {
@@ -37,5 +37,8 @@
             "type": "git",
             "url": "https://github.com/agencycoda/mia-core-mezzio.git"
         }
-    ]
+    ],
+    "require-dev": {
+        "rector/rector": "^1.2"
+    }
 }
