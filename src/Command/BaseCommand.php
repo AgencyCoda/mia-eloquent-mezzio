@@ -41,8 +41,11 @@ abstract class BaseCommand
 
     protected function initFacade()
     {
+        $manager = $this->capsule->getDatabaseManager();
+
         $app = new AppMock();
-        $app['db'] = $this->capsule;
+        $app['db'] = $manager;
+        $app['db.schema'] = $manager->connection()->getSchemaBuilder();
         Schema::setFacadeApplication($app);
     }
 
