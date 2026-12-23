@@ -176,11 +176,54 @@ class AppMock implements \Illuminate\Contracts\Foundation\Application, ArrayAcce
     }
 
     /**
-     * Get the path to the storage directory.
+     * Get the path to the language directory.
      *
+     * @param  string  $path
      * @return string
      */
-    public function storagePath()
+    public function langPath($path = '')
+    {
+
+    }
+
+    /**
+     * Get the path to the public directory.
+     *
+     * @param  string  $path
+     * @return string
+     */
+    public function publicPath($path = '')
+    {
+
+    }
+
+    /**
+     * Get the path to the storage directory.
+     *
+     * @param  string  $path
+     * @return string
+     */
+    public function storagePath($path = '')
+    {
+
+    }
+
+    /**
+     * Determine if the application has debug mode enabled.
+     *
+     * @return bool
+     */
+    public function hasDebugModeEnabled()
+    {
+
+    }
+
+    /**
+     * Get an instance of the maintenance mode manager implementation.
+     *
+     * @return \Illuminate\Contracts\Foundation\MaintenanceMode
+     */
+    public function maintenanceMode()
     {
 
     }
@@ -389,6 +432,17 @@ class AppMock implements \Illuminate\Contracts\Foundation\Application, ArrayAcce
     }
 
     /**
+     * Register a terminating callback with the application.
+     *
+     * @param  callable|string  $callback
+     * @return self
+     */
+    public function terminating($callback)
+    {
+
+    }
+
+    /**
      * Terminate the application.
      *
      * @return void
@@ -447,6 +501,18 @@ class AppMock implements \Illuminate\Contracts\Foundation\Application, ArrayAcce
     }
 
     /**
+     * Bind a callback to resolve with Container::call.
+     *
+     * @param  array|string  $method
+     * @param  \Closure  $callback
+     * @return void
+     */
+    public function bindMethod($method, $callback)
+    {
+
+    }
+
+    /**
      * Register a binding with the container.
      *
      * @param  string  $abstract
@@ -492,6 +558,30 @@ class AppMock implements \Illuminate\Contracts\Foundation\Application, ArrayAcce
      * @return void
      */
     public function singletonIf($abstract, $concrete = null)
+    {
+
+    }
+
+    /**
+     * Register a scoped binding in the container.
+     *
+     * @param  string  $abstract
+     * @param  \Closure|string|null  $concrete
+     * @return void
+     */
+    public function scoped($abstract, $concrete = null)
+    {
+
+    }
+
+    /**
+     * Register a scoped binding if it hasn't already been registered.
+     *
+     * @param  string  $abstract
+     * @param  \Closure|string|null  $concrete
+     * @return void
+     */
+    public function scopedIf($abstract, $concrete = null)
     {
 
     }
@@ -606,13 +696,25 @@ class AppMock implements \Illuminate\Contracts\Foundation\Application, ArrayAcce
     }
 
     /**
+     * Register a new before resolving callback.
+     *
+     * @param  \Closure|string  $abstract
+     * @param  \Closure|null  $callback
+     * @return void
+     */
+    public function beforeResolving($abstract, ?Closure $callback = null)
+    {
+
+    }
+
+    /**
      * Register a new resolving callback.
      *
      * @param  \Closure|string  $abstract
      * @param  \Closure|null  $callback
      * @return void
      */
-    public function resolving($abstract, Closure $callback = null)
+    public function resolving($abstract, ?Closure $callback = null)
     {
 
     }
@@ -624,7 +726,7 @@ class AppMock implements \Illuminate\Contracts\Foundation\Application, ArrayAcce
      * @param  \Closure|null  $callback
      * @return void
      */
-    public function afterResolving($abstract, Closure $callback = null)
+    public function afterResolving($abstract, ?Closure $callback = null)
     {
 
     }
