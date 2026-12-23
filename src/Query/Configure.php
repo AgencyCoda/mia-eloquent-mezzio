@@ -81,8 +81,8 @@ class Configure
      * @param \Psr\Http\Message\ServerRequestInterface $request
      */
     public function __construct(
-            \Mia\Core\Request\MiaRequestHandler $handler = null, 
-            \Psr\Http\Message\ServerRequestInterface $request = null)
+            ?\Mia\Core\Request\MiaRequestHandler $handler = null, 
+            ?\Psr\Http\Message\ServerRequestInterface $request = null)
     {
         // Procesamos los parametros enviados en la petición
         if($handler != null && $request != null){
@@ -542,8 +542,8 @@ class Configure
      * @param \Psr\Http\Message\ServerRequestInterface $request
      */
     protected function processParams(
-            \Mia\Core\Request\MiaRequestHandler $handler = null, 
-            \Psr\Http\Message\ServerRequestInterface $request = null)
+            ?\Mia\Core\Request\MiaRequestHandler $handler = null, 
+            ?\Psr\Http\Message\ServerRequestInterface $request = null)
     {
         // Procesar orden de la Query
         /*$ord = $handler->getParam($request, 'ord', '');
